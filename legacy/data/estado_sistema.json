@@ -1,0 +1,17 @@
+{
+    "inscripciones": {
+        "activa": true,
+        "fecha_inicio": "2026-01-17",
+        "fecha_fin": "2026-01-18"
+    },
+    "evaluaciones": {
+        "activa": false,
+        "fecha_inicio": null,
+        "fecha_fin": null
+    },
+    "postulaciones": {
+        "activa": false,
+        "fecha_inicio": null,
+        "fecha_fin": null
+    }
+}

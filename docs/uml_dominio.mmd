@@ -1,0 +1,149 @@
+classDiagram
+direction TB
+class Identificacion {
+  <<abstract>>
+  +valor str
+  +tipo str*
+  #_validar(valor)*
+}
+class Cedula {
+  +provincia str
+  +digito_verificador(nueve)$ int
+}
+class Pasaporte
+Identificacion <|-- Cedula
+Identificacion <|-- Pasaporte
+
+class AccionAfirmativa {
+  <<enumeration>>
+  columna
+  etiqueta
+  bloque
+  puntos_defecto
+}
+class RegistroCiudadano {
+  +nombres
+  +apellidos
+  +fecha_nacimiento
+  +nota_grado
+  +banderas  1/0
+  +edad(hoy) int
+  +condiciones() list
+}
+RegistroCiudadano --> Identificacion
+RegistroCiudadano --> AccionAfirmativa
+
+class Usuario {
+  <<abstract>>
+  +usuario
+  +nombre
+  +rol Rol*
+  +permisos() set*
+  +puede(permiso) bool
+}
+class Aspirante
+class Administrador
+Usuario <|-- Aspirante
+Usuario <|-- Administrador
+Aspirante o-- RegistroCiudadano
+class Cuenta
+class Sesion
+Sesion --> Usuario
+
+class Hasheador {
+  <<interface>>
+  +hashear(clave)*
+  +verificar(clave, hash)*
+}
+class HasheadorPBKDF2
+Hasheador <|.. HasheadorPBKDF2
+
+class Proceso {
+  +codigo
+  +habilitado
+  +simulador_activo
+  +fase(hoy) Fase
+  +inscripcion_abierta(hoy)
+  +evaluacion_abierta(hoy)
+}
+class Catalogo {
+  +facultades()
+  +carreras(f)
+  +area_de(f) Area
+}
+
+class EstructuraExamen {
+  <<abstract Strategy>>
+  +bloques(area)* list
+}
+class EstructuraUleam
+class EstructuraReducida
+class FabricaEstructura {
+  +crear(nombre)$
+}
+EstructuraExamen <|-- EstructuraUleam
+EstructuraExamen <|-- EstructuraReducida
+FabricaEstructura ..> EstructuraExamen : crea
+class SelectorPreguntas {
+  +sortear(estructura, area, banco)
+}
+class Pregunta
+class PreguntaAsignada {
+  +orden_opciones
+  +respuesta
+  +es_correcta bool
+}
+class IntentoExamen {
+  +nota
+  +responder()
+  +finalizar()
+}
+class EstadoIntento {
+  <<abstract State>>
+  +responder()*
+  +finalizar()*
+}
+class EnCurso
+class Rendido
+EstadoIntento <|-- EnCurso
+EstadoIntento <|-- Rendido
+IntentoExamen --> EstadoIntento
+IntentoExamen *-- PreguntaAsignada
+PreguntaAsignada --> Pregunta
+SelectorPreguntas ..> EstructuraExamen
+SelectorPreguntas ..> PreguntaAsignada : crea
+
+class ConfiguracionPuntaje {
+  +peso_examen
+  +peso_grado
+  +tope_vulnerabilidad
+  +puntos
+  +validar()
+}
+class CalculadoraNotaFinal {
+  +calcular(registro, examen, config) NotaFinal
+}
+CalculadoraNotaFinal ..> ConfiguracionPuntaje
+CalculadoraNotaFinal ..> RegistroCiudadano
+
+class PerfilAspirante {
+  +nombres
+  +apellidos
+  +correo
+  +telefono
+  +contacto_completo bool
+}
+class LectorNotas {
+  <<abstract Strategy>>
+  +leer(ruta)* filas
+}
+class LectorNotasCSV
+class LectorNotasJSON
+class LectorNotasExcel
+class FabricaLectorNotas {
+  +para(ruta)$
+}
+LectorNotas <|-- LectorNotasCSV
+LectorNotas <|-- LectorNotasJSON
+LectorNotas <|-- LectorNotasExcel
+FabricaLectorNotas ..> LectorNotas : crea

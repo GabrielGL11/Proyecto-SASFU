@@ -1,0 +1,10 @@
+{
+    "Ciencias de la Salud": {
+        "facultad": "Ciencias de la Salud",
+        "fecha": "2026-01-17",
+        "hora": "2026-01-18",
+        "aula": "109",
+        "habilitado": true,
+        "activo": false
+    }
+}

@@ -1,0 +1,40 @@
+[
+    {
+        "id": 1,
+        "cedula_aspirante": "0875959090",
+        "nombre_aspirante": "Verónica Chávez",
+        "asunto": "Olvido de contraseña",
+        "descripcion": "",
+        "estado": "resuelta",
+        "fecha_creacion": "2026-01-17 18:42:23",
+        "fecha_resolucion": "2026-01-17 18:45:04",
+        "resuelta_por": "Soporte: Soporte",
+        "derivada_a": null
+    },
+    {
+        "id": 2,
+        "cedula_aspirante": "0875959090",
+        "nombre_aspirante": "Verónica Chávez",
+        "asunto": "error en la sede que seleccione",
+        "descripcion": "",
+        "estado": "resuelta",
+        "fecha_creacion": "2026-01-17 18:55:06",
+        "fecha_resolucion": "2026-01-17 18:57:07",
+        "resuelta_por": "Administrador: Admin",
+        "derivada_a": "administrador",
+        "derivada_por": "Soporte",
+        "fecha_derivacion": "2026-01-17 18:56:04"
+    },
+    {
+        "id": 3,
+        "cedula_aspirante": "2249317518",
+        "nombre_aspirante": "Samuel Sánchez",
+        "asunto": "Error de inscripcion",
+        "descripcion": "",
+        "estado": "pendiente",
+        "fecha_creacion": "2026-01-17 20:38:04",
+        "fecha_resolucion": null,
+        "resuelta_por": null,
+        "derivada_a": null
+    }
+]

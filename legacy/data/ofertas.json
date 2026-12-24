@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "facultad": "Ingeniería, Industria y Arquitectura",
+    "activa": true
+  },
+  {
+    "id": 2,
+    "facultad": "Ciencias de la Salud",
+    "activa": false
+  }
+]

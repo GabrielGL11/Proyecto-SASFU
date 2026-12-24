@@ -1,0 +1,4 @@
+# Núcleo: solo biblioteca estándar de Python 3.10+ (Tkinter incluido en Windows/macOS; en Linux: sudo apt install python3-tk)
+pytest>=8        # pruebas
+psycopg2-binary  # solo si usa PostgreSQL
+openpyxl         # solo si carga notas desde Excel (.xlsx)

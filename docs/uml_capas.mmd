@@ -1,0 +1,111 @@
+classDiagram
+direction LR
+class Vista {
+  <<abstract>>
+  +ejecutar()*
+}
+class VistaConsola
+class VistaGrafica
+Vista <|-- VistaConsola
+Vista <|-- VistaGrafica
+class ControladorSASFU {
+  +iniciar_sesion()
+  +inscribirse()
+  +iniciar_examen()
+  +editar_configuracion()
+  +publicar()
+}
+Vista --> ControladorSASFU
+class Aplicacion {
+  <<composition root>>
+}
+ControladorSASFU --> Aplicacion
+
+class ServicioAutenticacion
+class ServicioInscripcion
+class ServicioExamen
+class ServicioBanco
+class ServicioConfiguracion
+class ServicioResultados
+class ServicioProceso
+class ServicioRegistro
+class ServicioNotas
+class ServicioPerfil
+Aplicacion o-- ServicioRegistro
+Aplicacion o-- ServicioNotas
+Aplicacion o-- ServicioPerfil
+Aplicacion o-- ServicioAutenticacion
+Aplicacion o-- ServicioInscripcion
+Aplicacion o-- ServicioExamen
+Aplicacion o-- ServicioBanco
+Aplicacion o-- ServicioConfiguracion
+Aplicacion o-- ServicioResultados
+Aplicacion o-- ServicioProceso
+
+class Validador {
+  <<abstract Chain>>
+  +luego(sig)
+  +validar(solicitud)
+  #_revisar()*
+}
+class ProcesoAbierto
+class ContactoCompleto
+class CarreraYSedeValidas
+class NoInscritoAun
+Validador <|-- ProcesoAbierto
+Validador <|-- ContactoCompleto
+Validador <|-- CarreraYSedeValidas
+Validador <|-- NoInscritoAun
+ServicioInscripcion --> Validador
+
+class RepositorioRegistro { <<interface>> }
+class RepositorioCuentas { <<interface>> }
+class RepositorioProcesos { <<interface>> }
+class RepositorioInscripciones { <<interface>> }
+class RepositorioBanco { <<interface>> }
+class RepositorioIntentos { <<interface>> }
+class RepositorioConfiguracion { <<interface>> }
+class RepositorioResultados { <<interface>> }
+class RepositorioNotas { <<interface>> }
+class RepositorioPerfiles { <<interface>> }
+ServicioAutenticacion --> RepositorioCuentas
+ServicioAutenticacion --> RepositorioRegistro
+ServicioInscripcion --> RepositorioInscripciones
+ServicioInscripcion --> RepositorioProcesos
+ServicioExamen --> RepositorioIntentos
+ServicioExamen --> RepositorioBanco
+ServicioConfiguracion --> RepositorioConfiguracion
+ServicioResultados --> RepositorioResultados
+ServicioNotas --> RepositorioNotas
+ServicioPerfil --> RepositorioPerfiles
+ServicioExamen --> ServicioNotas : registra (simulador)
+
+class BaseDatos {
+  <<abstract>>
+  +ejecutar()*
+  +consultar()*
+  +transaccion()*
+  +crear_esquema()
+}
+class BaseDatosSQLite
+class BaseDatosPostgres
+class FabricaBaseDatos {
+  +crear(motor)$
+}
+BaseDatos <|-- BaseDatosSQLite
+BaseDatos <|-- BaseDatosPostgres
+FabricaBaseDatos ..> BaseDatos : crea
+class RepositoriosSQL {
+  implementan las interfaces
+}
+RepositorioRegistro <|.. RepositoriosSQL
+RepositorioCuentas <|.. RepositoriosSQL
+RepositorioProcesos <|.. RepositoriosSQL
+RepositorioInscripciones <|.. RepositoriosSQL
+RepositorioBanco <|.. RepositoriosSQL
+RepositorioIntentos <|.. RepositoriosSQL
+RepositorioConfiguracion <|.. RepositoriosSQL
+RepositorioResultados <|.. RepositoriosSQL
+RepositorioNotas <|.. RepositoriosSQL
+RepositorioPerfiles <|.. RepositoriosSQL
+RepositoriosSQL --> BaseDatos

@@ -1,0 +1,39 @@
+[
+    {
+        "nombre": "Manta",
+        "activa": true
+    },
+    {
+        "nombre": "Chone",
+        "activa": true
+    },
+    {
+        "nombre": "Sucre",
+        "activa": true
+    },
+    {
+        "nombre": "El Carmen",
+        "activa": true
+    },
+    {
+        "nombre": "Pedernales",
+        "activa": true
+    },
+    {
+        "nombre": "Pichincha",
+        "activa": true
+    },
+    {
+        "nombre": "Flavio Alfaro",
+        "activa": true
+    },
+    {
+        "nombre": "Santo Domingo",
+        "activa": true
+    },
+    {
+        "nombre": "Tosagua",
+        "activa": true
+    }
+
+]

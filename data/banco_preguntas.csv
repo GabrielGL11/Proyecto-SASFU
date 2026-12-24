@@ -1,0 +1,301 @@
+materia,enunciado,opcion_a,opcion_b,opcion_c,opcion_d,correcta
+BIOLOGIA,¿Qué organelo celular es el principal sitio de producción de ATP mediante la respiración celular aerobia?,Aparato de Golgi,Lisosoma,Retículo endoplasmático rugoso,Mitocondria,D
+BIOLOGIA,¿En qué organelo de las células vegetales se realiza la fotosíntesis?,Vacuola central,Cloroplasto,Peroxisoma,Nucléolo,B
+BIOLOGIA,¿Cuál es la función principal de los ribosomas?,Sintetizar proteínas,Sintetizar lípidos de membrana,Digerir macromoléculas,Replicar el ADN,A
+BIOLOGIA,¿Cuál es el principal componente de la pared celular de las plantas?,Quitina,Peptidoglucano,Celulosa,Colágeno,C
+BIOLOGIA,"En un cruce entre dos individuos heterocigotos (Aa x Aa) con dominancia completa, ¿cuál es la proporción fenotípica esperada en la descendencia?",1 dominante : 1 recesivo,3 dominantes : 1 recesivo,1 : 2 : 1,9 : 3 : 3 : 1,B
+BIOLOGIA,"En un cruce Aa x aa con dominancia completa, ¿qué probabilidad hay de que un descendiente sea aa?",25 %,75 %,50 %,100 %,C
+BIOLOGIA,"En un cruce dihíbrido AaBb x AaBb con genes independientes y dominancia completa, ¿cuál es la proporción fenotípica esperada?",3 : 1,1 : 2 : 1,1 : 1 : 1 : 1,9 : 3 : 3 : 1,D
+BIOLOGIA,¿Cuál de los siguientes genotipos corresponde a un individuo heterocigoto para un gen?,Aa,AA,aa,XY,A
+BIOLOGIA,Un padre de grupo sanguíneo AB y una madre de grupo O (genotipo ii) tienen un hijo. ¿Qué grupos sanguíneos son posibles en el hijo?,AB u O,A o B,Solo AB,"A, B, AB u O",B
+BIOLOGIA,"El daltonismo se hereda por un alelo recesivo ligado al cromosoma X. Si una mujer portadora se une a un hombre de visión normal, ¿qué probabilidad tiene cada hijo varón de ser daltónico?",50 %,0 %,25 %,100 %,A
+BIOLOGIA,¿Qué base nitrogenada está presente en el ARN pero NO en el ADN?,Timina,Citosina,Adenina,Uracilo,D
+BIOLOGIA,"Si una cadena de ADN tiene la secuencia 5'-ATGC-3', ¿cuál es la secuencia de la cadena complementaria?",3'-UACG-5',3'-ATGC-5',3'-TACG-5',3'-TAGC-5',C
+BIOLOGIA,"En una célula eucariota, ¿dónde ocurre la transcripción del ADN a ARN mensajero?",En el ribosoma,En el aparato de Golgi,En el lisosoma,En el núcleo,D
+BIOLOGIA,"¿Qué aminoácido codifica el codón AUG, que además suele funcionar como codón de inicio?",Triptófano,Glicina,Metionina,Leucina,C
+BIOLOGIA,¿Cómo se denomina el proceso en el que los ribosomas utilizan la información del ARNm para ensamblar una proteína?,Traducción,Transcripción,Replicación,Duplicación,A
+BIOLOGIA,La replicación del ADN se describe como semiconservativa porque cada molécula hija contiene:,Dos cadenas completamente nuevas,Una cadena original y una cadena nueva,Dos cadenas originales,Fragmentos al azar de ambas cadenas,B
+BIOLOGIA,"¿Quién publicó en 1859 la obra El origen de las especies, que expone la teoría de la evolución por selección natural?",Gregor Mendel,Jean-Baptiste Lamarck,Charles Darwin,Louis Pasteur,C
+BIOLOGIA,¿Cuál de los siguientes pares es un ejemplo de estructuras homólogas?,El brazo humano y la aleta de una ballena,El ala de un ave y el ala de una mariposa,La aleta de un tiburón y la aleta de un delfín,El ojo de un pulpo y el ojo de una mosca,A
+BIOLOGIA,El ala de un ave y el ala de un insecto son ejemplo de estructuras:,Homólogas,Análogas,Vestigiales,Heredadas de un ancestro común reciente,B
+BIOLOGIA,¿Qué propuso Lamarck sobre la evolución de los seres vivos?,Que la selección natural elimina a los menos aptos,Que las especies nunca cambian,Que los genes se segregan de forma independiente,Que los caracteres adquiridos por el uso o desuso se heredan,D
+BIOLOGIA,"En una cadena alimentaria, ¿qué organismo ocupa el nivel de consumidor primario?",Una planta,Un carnívoro que come herbívoros,"Un herbívoro, como el conejo",Un hongo descomponedor,C
+BIOLOGIA,"Según la regla del 10 % de transferencia de energía, si los productores de un ecosistema almacenan 10 000 kJ, ¿cuánta energía llega aproximadamente a los consumidores secundarios?",1 000 kJ,10 kJ,5 000 kJ,100 kJ,D
+BIOLOGIA,"Los líquenes resultan de la asociación entre un hongo y un alga, de la cual ambos se benefician. ¿Qué tipo de relación es?",Mutualismo,Parasitismo,Comensalismo,Depredación,A
+BIOLOGIA,Una garrapata que se alimenta de la sangre de un perro y le causa daño establece una relación de:,Mutualismo,Parasitismo,Comensalismo,Competencia,B
+BIOLOGIA,"¿Qué bacterias del suelo, asociadas a las raíces de las leguminosas, fijan el nitrógeno atmosférico transformándolo en compuestos asimilables?",Escherichia,Rhizobium,Lactobacillus,Streptococcus,B
+BIOLOGIA,¿Qué proteína de los glóbulos rojos transporta oxígeno en la sangre?,Insulina,Queratina,Colágeno,Hemoglobina,D
+BIOLOGIA,"¿Qué órgano produce la insulina, hormona que reduce la concentración de glucosa en la sangre?",Hígado,Riñón,Páncreas,Glándula tiroides,C
+BIOLOGIA,¿Cuál es la unidad estructural y funcional del riñón?,Nefrona,Neurona,Alvéolo,Vellosidad intestinal,A
+BIOLOGIA,¿En qué estructuras pulmonares ocurre el intercambio de gases entre el aire y la sangre?,Bronquios,Tráquea,Laringe,Alvéolos,D
+BIOLOGIA,¿Por qué vasos sanguíneos llega la sangre oxigenada desde los pulmones al corazón?,Venas pulmonares,Arterias pulmonares,Vena cava superior,Arteria aorta,A
+BIOLOGIA,¿Qué parte de la neurona recibe normalmente los impulsos nerviosos de otras células?,Axón,Vaina de mielina,Dendritas,Terminales axónicos exclusivamente,C
+BIOLOGIA,"En la clasificación taxonómica, ¿qué categoría se encuentra inmediatamente por encima del género?",Especie,Familia,Orden,Clase,B
+BIOLOGIA,"En el nombre científico Homo sapiens, ¿qué palabra corresponde al género?",sapiens,Homo,Homo sapiens completo,"Ninguna, es solo el epíteto específico",B
+BIOLOGIA,¿Qué característica distingue al reino Fungi?,Organismos autótrofos con cloroplastos,Organismos procariotas con peptidoglucano,Organismos heterótrofos con pared celular de quitina,Organismos sin pared celular que se mueven con pseudópodos,C
+BIOLOGIA,"Durante la mitosis, ¿en qué fase se alinean los cromosomas en el plano ecuatorial de la célula?",Metafase,Profase,Anafase,Telofase,A
+BIOLOGIA,"Al finalizar la mitosis y la citocinesis de una célula diploide, ¿qué se obtiene?",Cuatro células haploides distintas,Dos células haploides,Cuatro células diploides distintas,Dos células hijas diploides genéticamente idénticas,D
+BIOLOGIA,"Al finalizar la meiosis de una célula diploide, ¿qué se obtiene?",Dos células diploides idénticas,Cuatro células haploides,Dos células haploides idénticas,Cuatro células diploides,B
+BIOLOGIA,¿En qué fase ocurre el entrecruzamiento (crossing-over) entre cromosomas homólogos?,Anafase de la mitosis,Metafase II de la meiosis,Telofase I de la meiosis,Profase I de la meiosis,D
+BIOLOGIA,¿Cuántos cromosomas tiene una célula somática humana normal y cuántos un gameto?,23 y 46,46 y 46,46 y 23,23 y 23,C
+BIOLOGIA,El síndrome de Down se debe a:,Trisomía del cromosoma 21,Monosomía del cromosoma X,Trisomía del cromosoma 13,Deleción del cromosoma 5,A
+QUIMICA,¿Qué propiedad de un átomo es la que define el elemento al que pertenece?,El número de neutrones,El número de electrones de valencia,La masa atómica,El número de protones (número atómico),D
+QUIMICA,¿Cómo se llaman los elementos del grupo 17 de la tabla periódica?,Halógenos,Alcalinos,Alcalinotérreos,Gases nobles,A
+QUIMICA,¿Cuál de los siguientes elementos es un metal alcalino?,Calcio,Sodio,Magnesio,Aluminio,B
+QUIMICA,¿Cuál es la configuración electrónica del sodio (Z = 11)?,1s2 2s2 2p6 3s2,1s2 2s2 2p6 3p1,1s2 2s2 2p6 3s1,1s2 2s2 2p5 3s2,C
+QUIMICA,¿Cuál es el elemento más electronegativo de la tabla periódica?,Oxígeno,Cloro,Francio,Flúor,D
+QUIMICA,¿Cuál de los siguientes elementos es un gas noble?,Nitrógeno,Argón,Cloro,Hidrógeno,B
+QUIMICA,¿Qué tipo de enlace se forma entre el sodio y el cloro en el NaCl?,Covalente apolar,Covalente polar,Iónico,Metálico,C
+QUIMICA,¿Qué tipo de enlace une los átomos de hidrógeno y oxígeno dentro de una molécula de agua?,Covalente polar,Iónico,Metálico,Covalente apolar,A
+QUIMICA,"En la molécula de oxígeno (O2), los dos átomos se unen mediante un enlace:",Covalente simple polar,Iónico,Covalente triple,Covalente doble apolar,D
+QUIMICA,El enlace metálico se explica por:,La transferencia total de electrones entre átomos,La compartición de pares de electrones entre dos átomos no metálicos,Una red de cationes rodeada por electrones deslocalizados,Las fuerzas de Van der Waals entre moléculas,C
+QUIMICA,¿Qué geometría molecular tiene el agua (H2O)?,Angular,Lineal,Tetraédrica,Trigonal plana,A
+QUIMICA,¿Cuál es el nombre del compuesto Na2O?,Peróxido de sodio,Óxido de sodio,Hidróxido de sodio,Óxido de disodio y oxígeno,B
+QUIMICA,¿Cuál es el nombre del compuesto Fe2O3 en nomenclatura de Stock?,Óxido de hierro(II),Óxido de hierro(III),Óxido ferroso,Peróxido de hierro,B
+QUIMICA,¿Cuál es el nombre del compuesto H2SO4?,Ácido sulfuroso,Ácido clorhídrico,Ácido nítrico,Ácido sulfúrico,D
+QUIMICA,¿Cuál es la fórmula del hidróxido de calcio?,Ca(OH)2,CaOH,CaO2H,Ca2(OH),A
+QUIMICA,¿Cuál es el nombre del compuesto CaCO3?,Bicarbonato de calcio,Óxido de calcio,Carbonato de calcio,Carburo de calcio,C
+QUIMICA,¿Cuál es el nombre del compuesto KNO3?,Nitrito de potasio,Nitrato de potasio,Nitruro de potasio,Nitrato de sodio,B
+QUIMICA,"Con las masas atómicas H = 1 y O = 16, ¿cuántos moles hay en 36 g de agua (H2O)?",1 mol,3 mol,4 mol,2 mol,D
+QUIMICA,"Con las masas atómicas C = 12 y O = 16, ¿cuál es la masa de 3 mol de CO2?",44 g,88 g,132 g,176 g,C
+QUIMICA,"¿Cuántas moléculas hay en 0,5 mol de una sustancia molecular? (Número de Avogadro = 6,02 x 10^23)","3,01 x 10^23","6,02 x 10^23","1,20 x 10^24","3,01 x 10^22",A
+QUIMICA,"Para la reacción 2 H2 + O2 -> 2 H2O (H = 1; O = 16), ¿qué masa de agua se produce a partir de 4 g de H2 con oxígeno en exceso?",36 g,18 g,72 g,4 g,A
+QUIMICA,"Para la reacción N2 + 3 H2 -> 2 NH3, ¿cuántos moles de NH3 se forman a partir de 6 mol de H2 con N2 en exceso?",2 mol,4 mol,6 mol,9 mol,B
+QUIMICA,"En la descomposición CaCO3 -> CaO + CO2 (Ca = 40; C = 12; O = 16), ¿qué masa de CaO se obtiene de 200 g de CaCO3 puro con rendimiento del 100 %?",56 g,200 g,112 g,88 g,C
+QUIMICA,"Si el rendimiento teórico de una reacción es 50 g y se obtienen realmente 40 g de producto, ¿cuál es el porcentaje de rendimiento?",125 %,20 %,90 %,80 %,D
+QUIMICA,Se mezclan 2 mol de H2 con 2 mol de O2 según 2 H2 + O2 -> 2 H2O. ¿Cuál es el reactivo limitante?,H2,O2,H2O,"Ninguno, ambos se consumen por completo",A
+QUIMICA,¿Cuál es la molaridad de una solución que contiene 20 g de NaOH (masa molar 40 g/mol) en 500 mL de solución?,"0,5 M",2 M,"0,04 M",1 M,D
+QUIMICA,"¿Cuántos moles de soluto hay en 250 mL de una solución 0,2 M?","0,5 mol","0,05 mol","0,2 mol","0,8 mol",B
+QUIMICA,Se diluyen 100 mL de una solución 2 M hasta un volumen final de 400 mL. ¿Cuál es la nueva concentración?,8 M,1 M,"0,5 M","0,25 M",C
+QUIMICA,"¿Cuál es el pH de una solución de HCl 0,01 M (ácido fuerte totalmente disociado)?",1,"0,01",12,2,D
+QUIMICA,"¿Cuál es el pH de una solución de NaOH 0,001 M a 25 °C?",11,3,10,13,A
+QUIMICA,¿Cuántas veces es mayor la concentración de iones H+ en una solución de pH 3 que en una de pH 6?,3 veces,1 000 veces,10 veces,100 veces,B
+QUIMICA,¿Qué pH tiene una solución neutra a 25 °C?,0,1,7,14,C
+QUIMICA,"En la reacción de neutralización HCl + NaOH, ¿qué productos se forman?",NaClO y H2,Na2O y HCl,NaH y HClO,NaCl y H2O,D
+QUIMICA,La reacción 2 Mg + O2 -> 2 MgO es una reacción de:,Síntesis (combinación),Descomposición,Desplazamiento simple,Doble desplazamiento,A
+QUIMICA,"Al balancear C3H8 + O2 -> CO2 + H2O, ¿cuál es el coeficiente del O2?",3,4,5,10,C
+QUIMICA,¿Qué productos se obtienen en la combustión completa del metano (CH4)?,CO y H2,CO2 y H2O,C y H2O,CO2 y H2,B
+QUIMICA,¿Cuál es el nombre y la fórmula del alcano de tres átomos de carbono?,"Propeno, C3H6","Propino, C3H4","Butano, C4H10","Propano, C3H8",D
+QUIMICA,¿Qué grupo funcional caracteriza a los ácidos carboxílicos?,-OH,-COOH,-CHO,-NH2,B
+QUIMICA,"¿Qué tipo de hidrocarburo contiene al menos un triple enlace carbono-carbono, como el etino?",Alcano,Alqueno,Alquino,Aromático,C
+QUIMICA,"Con las masas atómicas H = 1 y O = 16, ¿cuál es el porcentaje en masa de hidrógeno en el agua (H2O)?","11,1 %","88,9 %","5,6 %","33,3 %",A
+HISTORIA,¿En qué fecha se produjo el Primer Grito de Independencia en Quito?,9 de octubre de 1820,10 de agosto de 1809,24 de mayo de 1822,5 de junio de 1895,B
+HISTORIA,"¿Qué batalla, librada el 24 de mayo de 1822 en las faldas del volcán Pichincha, selló la independencia de Quito?",Batalla de Ayacucho,Batalla de Tarqui,Batalla de Boyacá,Batalla de Pichincha,D
+HISTORIA,¿Qué ciudad proclamó su independencia el 9 de octubre de 1820?,Guayaquil,Cuenca,Quito,Loja,A
+HISTORIA,¿Quién fue el primer presidente del Ecuador como Estado independiente en 1830?,Vicente Rocafuerte,José María Urbina,Gabriel García Moreno,Juan José Flores,D
+HISTORIA,"La Revolución Liberal ecuatoriana, liderada por Eloy Alfaro, triunfó en el año:",1830,1845,1944,1895,D
+HISTORIA,¿Quién fundó la ciudad de San Francisco de Quito en 1534?,Francisco de Orellana,Francisco Pizarro,Sebastián de Belalcázar,Diego de Almagro,C
+HISTORIA,¿Qué conquistador español capturó al inca Atahualpa en Cajamarca en 1532?,Hernán Cortés,Sebastián de Belalcázar,Francisco Pizarro,Cristóbal Colón,C
+HISTORIA,¿En qué año llegó Cristóbal Colón a América por primera vez?,1453,1492,1519,1532,B
+HISTORIA,La Revolución Francesa se inició en el año:,1789,1776,1815,1848,A
+HISTORIA,¿Entre qué años se desarrolló la Primera Guerra Mundial?,1905 a 1910,1939 a 1945,1920 a 1925,1914 a 1918,D
+HISTORIA,¿En qué año terminó la Segunda Guerra Mundial?,1918,1939,1953,1945,D
+HISTORIA,La caída del Muro de Berlín ocurrió en el año:,1989,1961,1975,1991,A
+HISTORIA,¿Qué entidad política fundó Simón Bolívar tras el Congreso de Angostura de 1819?,La Gran Colombia,El Virreinato del Perú,La Confederación Perú-Boliviana,Las Provincias Unidas del Río de la Plata,A
+HISTORIA,"¿En qué provincia actual del Ecuador se encuentra el sitio arqueológico de la cultura Valdivia, una de las más antiguas con cerámica de América?",Carchi,Napo,Santa Elena,Azuay,C
+HISTORIA,¿Qué pueblo ancestral habitó principalmente el territorio de las actuales provincias de Azuay y Cañar?,Los caras,Los huancavilcas,Los cañaris,Los shuar,C
+HISTORIA,¿En qué año se creó la Real Audiencia de Quito?,1492,1700,1563,1809,C
+HISTORIA,La Misión Geodésica Francesa llegó a la Audiencia de Quito en 1736 con el objetivo de:,Buscar yacimientos de oro,Establecer una misión evangelizadora,Medir un arco de meridiano para determinar la forma de la Tierra,Trazar el Camino Real hacia Lima,C
+HISTORIA,¿Quién dirigió la expedición que descubrió el río Amazonas en 1541-1542 partiendo desde Quito?,Gonzalo Pizarro,Pedro de Valdivia,Juan de Garay,Francisco de Orellana,D
+HISTORIA,"¿Quién fue el autor del periódico Primicias de la Cultura de Quito (1792), considerado precursor de la independencia?",Juan Montalvo,Juan León Mera,Pedro Vicente Maldonado,Eugenio Espejo,D
+HISTORIA,"¿Qué batalla de 1824, dirigida por Antonio José de Sucre, consolidó la independencia de Sudamérica?",Batalla de Ayacucho,Batalla de Carabobo,Batalla de Junín,Batalla de Maipú,A
+HISTORIA,¿Dónde se originó el movimiento cultural del Renacimiento en el siglo XIV?,Inglaterra,Italia,Rusia,España,B
+HISTORIA,La Revolución Industrial comenzó en el siglo XVIII en:,Gran Bretaña,Estados Unidos,Alemania,Japón,A
+HISTORIA,¿En qué año se considera la caída del Imperio Romano de Occidente?,27 a. C.,330 d. C.,1453 d. C.,476 d. C.,D
+HISTORIA,"¿Qué civilización antigua dejó el Código de Hammurabi, uno de los primeros conjuntos de leyes escritas?",Egipto,Grecia,Babilonia (Mesopotamia),Roma,C
+HISTORIA,"¿Cuál era la capital del Tahuantinsuyo, el imperio inca?",Quito,Cusco,Machu Picchu,Tiahuanaco,B
+HISTORIA,¿Cuál era la capital del imperio azteca?,Cusco,Tenochtitlan,Chichén Itzá,Tikal,B
+HISTORIA,¿En qué año se declaró la independencia de los Estados Unidos?,1789,1812,1776,1861,C
+HISTORIA,¿Qué ciudad fue sede de la entrevista entre Simón Bolívar y José de San Martín en julio de 1822?,Quito,Guayaquil,Lima,Caracas,B
+HISTORIA,"¿Qué inca dividió el Tahuantinsuyo entre sus hijos Huáscar y Atahualpa, lo que provocó una guerra civil?",Pachacútec,Huayna Cápac,Túpac Yupanqui,Manco Cápac,B
+HISTORIA,"¿En qué año el Distrito del Sur, Quito y Guayaquil se separaron de la Gran Colombia para formar el Estado del Ecuador?",1830,1822,1845,1895,A
+HISTORIA,¿En qué año adoptó Ecuador el dólar estadounidense como moneda oficial?,1982,2000,1992,2008,B
+HISTORIA,¿Qué enfrentamiento ideológico y político dominó el mundo entre 1947 y 1991 sin un choque militar directo entre las dos potencias?,La Guerra Fría,La Guerra de los Cien Años,La Guerra de los Treinta Años,La Guerra del Pacífico,A
+HISTORIA,¿Qué presidente decretó la abolición de la esclavitud en el Ecuador en 1851?,Juan José Flores,Gabriel García Moreno,Eloy Alfaro,José María Urbina,D
+HISTORIA,¿Qué revolución de mayo de 1944 llevó nuevamente al poder a José María Velasco Ibarra?,La Revolución Liberal,La Revolución Marcista,La Gloriosa,La Revolución Juliana,C
+HISTORIA,¿Qué tratado de 1942 puso fin al conflicto bélico de 1941 entre Ecuador y Perú?,Tratado de Tordesillas,Tratado de Versalles,Protocolo de Río de Janeiro,Acuerdo de Brasilia,C
+HISTORIA,¿Cuál de estas es una de las cinco funciones del Estado ecuatoriano según la Constitución de 2008?,Función de Transparencia y Control Social,Función Militar,Función Municipal,Función Económica Privada,A
+HISTORIA,"Según la Constitución del Ecuador, el voto es facultativo para:",Los mayores de 18 y menores de 65 años,Todos los ciudadanos sin excepción,Únicamente los funcionarios públicos,Las personas de 16 y 17 años,D
+HISTORIA,¿Qué naturalista británico visitó las islas Galápagos en 1835 y recogió observaciones fundamentales para su teoría de la evolución?,Alexander von Humboldt,Charles Darwin,Isaac Newton,Louis Pasteur,B
+HISTORIA,¿Qué obra impulsada por Eloy Alfaro unió Guayaquil y Quito y se completó en 1908?,El canal de Panamá,El ferrocarril transandino,La carretera Panamericana,El oleoducto transecuatoriano,B
+HISTORIA,"¿En qué año comenzó la exportación de petróleo del Oriente ecuatoriano, iniciando el llamado auge petrolero?",1972,1950,1964,1990,A
+FISICA,Un ciclista se mueve con velocidad constante de 20 m/s durante 15 s. ¿Qué distancia recorre?,35 m,150 m,300 m,3 000 m,C
+FISICA,Un auto parte del reposo y alcanza 30 m/s en 6 s con aceleración constante. ¿Cuál es su aceleración?,5 m/s²,"0,2 m/s²",6 m/s²,180 m/s²,A
+FISICA,"Se deja caer una piedra desde el reposo (g = 10 m/s², sin rozamiento). ¿Qué velocidad tiene a los 3 s?","3,3 m/s",30 m/s,13 m/s,45 m/s,B
+FISICA,"Un objeto cae desde el reposo durante 5 s (g = 10 m/s², sin rozamiento). ¿Qué altura recorre?",50 m,250 m,25 m,125 m,D
+FISICA,Una pelota se lanza verticalmente hacia arriba con 40 m/s (g = 10 m/s²). ¿Cuál es su altura máxima?,40 m,80 m,160 m,400 m,B
+FISICA,Una pelota se lanza verticalmente hacia arriba con 30 m/s (g = 10 m/s²). ¿Cuánto tarda en regresar al punto de lanzamiento?,6 s,3 s,9 s,12 s,A
+FISICA,Un vehículo viaja a 72 km/h. Esta velocidad equivale a:,72 m/s,"259,2 m/s",20 m/s,"7,2 m/s",C
+FISICA,Un móvil con velocidad inicial de 10 m/s acelera a 2 m/s² durante 5 s. ¿Qué distancia recorre?,60 m,50 m,100 m,75 m,D
+FISICA,Un cuerpo parte del reposo con aceleración de 4 m/s². ¿Qué velocidad tiene después de recorrer 18 m?,72 m/s,"8,5 m/s",12 m/s,6 m/s,C
+FISICA,¿Qué fuerza neta se necesita para acelerar un cuerpo de 5 kg a 4 m/s²?,20 N,"1,25 N",9 N,"0,8 N",A
+FISICA,¿Cuál es el peso de un cuerpo de 8 kg? (g = 10 m/s²),80 N,8 N,"0,8 N",18 N,A
+FISICA,"Una caja de 50 kg descansa sobre un piso horizontal con coeficiente de rozamiento cinético 0,4. ¿Cuál es la fuerza de rozamiento? (g = 10 m/s²)",200 N,20 N,125 N,500 N,A
+FISICA,Un bloque de 6 kg es empujado con 50 N sobre una superficie con rozamiento de 20 N. ¿Cuál es su aceleración?,5 m/s²,"8,3 m/s²","3,3 m/s²",12 m/s²,A
+FISICA,"Según la tercera ley de Newton, si un cuerpo A ejerce una fuerza sobre un cuerpo B, entonces:",B no ejerce ninguna fuerza sobre A,B ejerce sobre A una fuerza mayor en el mismo sentido,La fuerza sobre B se anula con la fuerza del suelo siempre,B ejerce sobre A una fuerza de igual magnitud y sentido contrario,D
+FISICA,La tendencia de un cuerpo a mantener su estado de reposo o de movimiento rectilíneo uniforme se describe en la:,Segunda ley de Newton,Primera ley de Newton,Tercera ley de Newton,Ley de la gravitación universal,B
+FISICA,"Una fuerza de 30 N forma un ángulo de 60° con el desplazamiento de 10 m. ¿Qué trabajo realiza? (cos 60° = 0,5)",300 J,260 J,150 J,15 J,C
+FISICA,¿Cuál es la energía cinética de un cuerpo de 4 kg que se mueve a 5 m/s?,100 J,50 J,20 J,10 J,B
+FISICA,¿Cuál es la energía potencial gravitatoria de un cuerpo de 2 kg a 15 m de altura? (g = 10 m/s²),30 J,150 J,3 J,300 J,D
+FISICA,Una máquina realiza 600 J de trabajo en 20 s. ¿Cuál es su potencia?,12 000 W,30 W,300 W,"0,03 W",B
+FISICA,"Un cuerpo cae libremente desde 20 m de altura (g = 10 m/s², sin rozamiento). ¿Con qué rapidez llega al suelo?",10 m/s,40 m/s,20 m/s,200 m/s,C
+FISICA,¿Cuánto calor se necesita para elevar la temperatura de 500 g de agua de 20 °C a 60 °C? (c = 1 cal/g·°C),10 000 cal,500 cal,20 000 cal,40 cal,C
+FISICA,"Si la escala Kelvin se obtiene sumando 273 a la escala Celsius, ¿a cuántos °C equivale 300 K?",573 °C,-27 °C,27 °C,300 °C,C
+FISICA,La energía del Sol llega a la Tierra a través del espacio vacío principalmente por:,Conducción,Convección,Radiación,Evaporación,C
+FISICA,Un resistor de 4 Ω está conectado a una batería de 12 V. ¿Qué corriente circula?,48 A,8 A,3 A,"0,33 A",C
+FISICA,"Tres resistencias de 3 Ω, 5 Ω y 2 Ω se conectan en serie. ¿Cuál es la resistencia equivalente?",10 Ω,"0,97 Ω",30 Ω,"3,3 Ω",A
+FISICA,Dos resistencias de 6 Ω y 3 Ω se conectan en paralelo. ¿Cuál es la resistencia equivalente?,9 Ω,2 Ω,"4,5 Ω",18 Ω,B
+FISICA,Un artefacto conectado a 110 V consume 5 A. ¿Cuál es su potencia eléctrica?,22 W,550 W,115 W,"0,045 W",B
+FISICA,Un aparato de 2 kW funciona durante 3 horas. ¿Cuánta energía consume?,"1,5 kWh",6 kWh,5 kWh,"0,67 kWh",B
+FISICA,"Según la ley de Coulomb, si se duplica la distancia entre dos cargas puntuales, la fuerza eléctrica entre ellas:",Se reduce a la mitad,Se duplica,Se cuadruplica,Se reduce a la cuarta parte,D
+FISICA,Una onda tiene frecuencia de 50 Hz y longitud de onda de 4 m. ¿Cuál es su velocidad de propagación?,"12,5 m/s",200 m/s,54 m/s,"0,08 m/s",B
+FISICA,Un fenómeno oscila con frecuencia de 5 Hz. ¿Cuál es su periodo?,5 s,25 s,"0,5 s","0,2 s",D
+FISICA,El sonido es una onda:,Transversal que se propaga en el vacío,Electromagnética que se propaga en el vacío,Transversal que solo se propaga en sólidos,Longitudinal que necesita un medio material para propagarse,D
+FISICA,La unidad de fuerza newton (N) equivale en unidades base del SI a:,kg·m/s²,kg·m/s,kg·m²/s²,kg/(m·s²),A
+FISICA,"Una fuerza de 200 N actúa perpendicularmente sobre un área de 0,5 m². ¿Qué presión ejerce?",100 Pa,400 Pa,"200,5 Pa",40 Pa,B
+FISICA,Un cuerpo tiene una masa de 2 000 kg y ocupa un volumen de 4 m³. ¿Cuál es su densidad?,8 000 kg/m³,2 004 kg/m³,"0,002 kg/m³",500 kg/m³,D
+FISICA,Un objeto se mueve en una circunferencia de 5 m de radio con rapidez constante de 10 m/s. ¿Cuál es su aceleración centrípeta?,20 m/s²,2 m/s²,50 m/s²,"0,5 m/s²",A
+FISICA,¿Cuál es la cantidad de movimiento de un cuerpo de 3 kg que se mueve a 8 m/s?,24 kg·m/s,11 kg·m/s,"2,7 kg·m/s",192 kg·m/s,A
+FISICA,Un carrito de 2 kg a 6 m/s choca con otro de 4 kg en reposo y quedan unidos. ¿Qué velocidad tienen juntos después del choque?,3 m/s,4 m/s,2 m/s,1 m/s,C
+FISICA,¿Qué presión hidrostática hay a 5 m de profundidad en agua? (ρ = 1 000 kg/m³; g = 10 m/s²; ignora la presión atmosférica),5 000 Pa,500 Pa,200 Pa,50 000 Pa,D
+FISICA,"Un resorte de constante k = 200 N/m se estira 0,1 m. ¿Qué fuerza ejerce según la ley de Hooke?",2 000 N,2 N,"0,0005 N",20 N,D
+MATEMATICA,Resuelva la ecuacion 3x - 7 = 2x + 5.,2,-12,12,8,C
+MATEMATICA,Resuelva 2(x - 3) = 14.,4,10,7,11,B
+MATEMATICA,Las raices de x^2 - 5x + 6 = 0 son:,-2 y -3,1 y 6,2 y -3,2 y 3,D
+MATEMATICA,La factorizacion de x^2 - 9 es:,(x - 3)(x + 3),(x - 3)^2,(x + 3)^2,(x - 9)(x + 1),A
+MATEMATICA,Al desarrollar (2x + 3)^2 se obtiene:,4x^2 + 12x + 9,4x^2 + 9,2x^2 + 6x + 9,4x^2 + 6x + 9,A
+MATEMATICA,"Resuelva el sistema x + y = 10, x - y = 4. El valor de x*y es:",10,24,16,21,D
+MATEMATICA,Las soluciones de 2x^2 - 3x - 2 = 0 son:,x = -2 y x = 1/2,x = 2 y x = 1/2,x = 2 y x = -1/2,x = 1 y x = -2,C
+MATEMATICA,La solucion de la inecuacion 3x - 5 > 10 es:,x < 5,x > 5/3,x > 5,x > 15,C
+MATEMATICA,"Si 5/x = 15/6, entonces x es igual a:",3,15/2,18/5,2,D
+MATEMATICA,"Si f(x) = 2x^2 - 3x + 1, entonces f(3) es:",8,10,14,12,B
+MATEMATICA,Sean f(x) = x + 2 y g(x) = 3x. El valor de f(g(2)) es:,12,8,10,11,B
+MATEMATICA,"La pendiente de la recta que pasa por (1, 2) y (4, 11) es:",1/3,5,3,9,C
+MATEMATICA,La ecuacion de la recta con pendiente 2 que corta al eje y en -3 es:,y = -3x + 2,y = 2x + 3,y = -2x - 3,y = 2x - 3,D
+MATEMATICA,El vertice de la parabola y = x^2 - 6x + 5 es:,"(-3, -4)","(3, -4)","(3, 4)","(6, 5)",B
+MATEMATICA,El dominio de f(x) = raiz(x - 4) es:,x >= 4,x > 4 unicamente,x <= 4,todos los reales,A
+MATEMATICA,La funcion inversa de f(x) = 2x + 6 es:,x/2 - 6,(x + 6)/2,(x - 6)/2,1/(2x + 6),C
+MATEMATICA,"La distancia entre los puntos (1, 2) y (4, 6) es:",5,7,25,9,A
+MATEMATICA,El area de un triangulo de base 10 cm y altura 6 cm es:,30 cm^2,60 cm^2,16 cm^2,15 cm^2,A
+MATEMATICA,En un triangulo rectangulo los catetos miden 5 y 12. La hipotenusa mide:,17,13,7,15,B
+MATEMATICA,El area de un circulo de radio 7 cm es:,14pi cm^2,7pi cm^2,98pi cm^2,49pi cm^2,D
+MATEMATICA,El volumen de un cilindro de radio 3 cm y altura 5 cm es:,15pi cm^3,30pi cm^3,135pi cm^3,45pi cm^3,D
+MATEMATICA,La suma de los angulos interiores de un hexagono es:,540,1080,720,360,C
+MATEMATICA,El numero de diagonales de un octogono es:,28,40,20,24,C
+MATEMATICA,El valor de sen(30) + cos(60) es:,raiz(3)/2,1/2,raiz(3),1,D
+MATEMATICA,En un triangulo rectangulo la hipotenusa mide 10 y un angulo agudo mide 30. El cateto opuesto a ese angulo mide:,5raiz(3),5,10raiz(3),20,B
+MATEMATICA,El valor de tan(45) + sen(90) es:,2,1,raiz(2),1/2,A
+MATEMATICA,"Si sen(x) = 3/5 con x agudo, entonces cos(x) es:",3/4,5/4,4/5,2/5,C
+MATEMATICA,"Al lanzar dos dados, la probabilidad de que la suma sea 7 es:",7/36,1/6,1/12,5/36,B
+MATEMATICA,Una urna tiene 3 bolas rojas y 5 azules. La probabilidad de extraer una roja es:,3/5,3/8,5/8,1/3,B
+MATEMATICA,El numero de formas de elegir 2 estudiantes de un grupo de 6 es:,30,12,15,36,C
+MATEMATICA,El numero de ordenaciones distintas de las letras de la palabra LUNA es:,24,16,12,4,A
+MATEMATICA,"Al lanzar dos monedas, la probabilidad de obtener al menos una cara es:",1/2,1/4,2/3,3/4,D
+MATEMATICA,El valor de log2(32) + log3(81) es:,7,9,20,6,B
+MATEMATICA,El valor de log(4) + log(25) en base 10 es:,1,log(29),2,100,C
+MATEMATICA,La solucion de 2^(x+1) = 32 es:,5,3,16,4,D
+MATEMATICA,La solucion de log3(x - 1) = 2 es:,7,9,10,8,C
+MATEMATICA,"En una progresion aritmetica con a1 = 4 y razon 3, el decimo termino es:",31,34,27,30,A
+MATEMATICA,La suma de los 10 primeros terminos de la progresion aritmetica con a1 = 4 y razon 3 es:,310,170,350,175,D
+MATEMATICA,"En una progresion geometrica con a1 = 3 y razon 2, el sexto termino es:",96,192,48,36,A
+MATEMATICA,La suma de la serie geometrica infinita 6 + 2 + 2/3 + ... es:,8,9,12,3,B
+MATEMATICA,"En la progresion aritmetica 7, 11, 15, ... el termino 51 ocupa la posicion:",12,11,13,14,A
+MATEMATICA,La expresion raiz(50) es igual a:,5raiz(2),25raiz(2),2raiz(5),10raiz(5),A
+MATEMATICA,Las soluciones de |2x - 3| = 7 son:,x = 5 y x = 2,x = 5 y x = -2,x = -5 y x = 2,x = 5 solamente,B
+MATEMATICA,La suma de las raices de x^2 - 7x + 10 = 0 es:,10,-7,5,7,D
+MATEMATICA,El valor de (2^3)(2^4)/2^5 es:,4,2,8,16,A
+NUMERICO,"Complete la serie: 2, 5, 10, 17, 26, ...",37,35,36,38,A
+NUMERICO,"Complete la serie: 3, 6, 12, 24, ...",36,42,48,30,C
+NUMERICO,"Complete la serie: 1, 1, 2, 3, 5, 8, ...",11,13,12,15,B
+NUMERICO,"Complete la serie: 2, 6, 12, 20, 30, ...",40,38,42,44,C
+NUMERICO,"Complete la serie: 81, 27, 9, 3, ...",0,2,1,6,C
+NUMERICO,"Complete la serie alternada: 1, 4, 2, 8, 3, 12, 4, ...",5,16,8,20,B
+NUMERICO,El 20% de 350 es:,60,70,75,80,B
+NUMERICO,Un articulo de $80 tiene un descuento del 15%. Su precio final es:,$68,$65,$72,$12,A
+NUMERICO,Un valor aumenta 25% y luego disminuye 20%. El resultado respecto al valor inicial es:,no cambia,aumenta 5%,disminuye 5%,aumenta 2%,A
+NUMERICO,36 es el ... por ciento de 240:,6.7%,15%,20%,12%,B
+NUMERICO,"Un producto cuesta $50 antes de IVA. Con IVA del 12%, el precio final es:",$56,$62,$55,$50.12,A
+NUMERICO,Un numero aumentado en 30% es 91. El numero es:,65,71,70,118,C
+NUMERICO,"Seis obreros construyen un muro en 20 dias. Con 8 obreros, al mismo ritmo, lo harian en:",26 dias,12 dias,16 dias,15 dias,D
+NUMERICO,"Si 12 cuadernos cuestan $18, 20 cuadernos cuestan:",$24,$36,$30,$32,C
+NUMERICO,Un auto recorre 240 km con 16 litros. Con 10 litros recorrera:,160 km,150 km,96 km,144 km,B
+NUMERICO,Dos numeros estan en razon 3:5 y suman 40. El mayor es:,15,24,30,25,D
+NUMERICO,"Se reparten $1200 en partes proporcionales a 2, 3 y 7. La mayor parte es:",$600,$700,$500,$800,B
+NUMERICO,"En una reunion la razon de hombres a mujeres es 4:5. Si hay 180 personas, las mujeres son:",80,100,90,45,B
+NUMERICO,"En un mapa a escala 1:50000, 4 cm representan en la realidad:",200 m,20 km,8 km,2 km,D
+NUMERICO,El padre tiene el triple de la edad del hijo y juntos suman 48 anos. El hijo tiene:,16 anos,14 anos,12 anos,10 anos,C
+NUMERICO,Ana y Beto suman 38 anos. Hace 4 anos Ana tenia el doble de la edad de Beto. La edad actual de Ana es:,24 anos,20 anos,28 anos,14 anos,A
+NUMERICO,Dos autos parten de ciudades separadas 300 km y viajan uno hacia el otro a 60 km/h y 40 km/h. Se encuentran despues de:,3 horas,5 horas,7.5 horas,2 horas,A
+NUMERICO,Un auto a 80 km/h persigue a otro que va a 50 km/h y le lleva 90 km de ventaja. Lo alcanza en:,3 horas,1.8 horas,2 horas,4.5 horas,A
+NUMERICO,Un movil va de A a B a 60 km/h y regresa a 40 km/h. Su velocidad media en todo el viaje es:,50 km/h,52 km/h,45 km/h,48 km/h,D
+NUMERICO,Un tren de 150 m de largo viaja a 54 km/h. Para pasar completamente frente a un poste tarda:,15 s,2.8 s,10 s,27 s,C
+NUMERICO,Se mezclan 20 L de solucion al 10% con 30 L de solucion al 20%. La concentracion resultante es:,15%,16%,14%,18%,B
+NUMERICO,Se mezclan 4 kg de cafe a $5/kg con 6 kg de cafe a $10/kg. El precio por kg de la mezcla es:,$7.50,$7,$8.50,$8,D
+NUMERICO,"Una tabla muestra ventas diarias: lunes 12, martes 18, miercoles 15, jueves 27. El promedio diario es:",15,19,20,18,D
+NUMERICO,"En una fabrica, de 2000 piezas, la linea A produjo el 40% y la B el 35%. La linea C produjo:",500,600,700,400,A
+NUMERICO,Las ventas pasaron de 80 a 100 unidades. El incremento porcentual fue:,20%,30%,2%,25%,D
+VERBAL,Analogía: ABRIGO : FRÍO :: PARAGUAS : ?,lluvia,sol,nube,calle,A
+VERBAL,Analogía: MÉDICO : HOSPITAL :: PROFESOR : ?,cuaderno,colegio,nota,vacaciones,B
+VERBAL,Analogía: ZAPATO : PIE :: GUANTE : ?,brazo,dedo,mano,invierno,C
+VERBAL,Analogía: ESCULTOR : ESTATUA :: ARQUITECTO : ?,ladrillo,obrero,pincel,edificio,D
+VERBAL,Antónimo de EFÍMERO:,perdurable,breve,frágil,pasajero,A
+VERBAL,Sinónimo de LOCUAZ:,callado,hablador,tímido,ruidoso,B
+VERBAL,Antónimo de PRÓDIGO:,derrochador,generoso,ahorrativo,adinerado,C
+VERBAL,Elija el sinónimo contextual de la palabra en mayúscula: «El juez fue ÍNTEGRO al dictar su sentencia».,severo,apresurado,famoso,honesto,D
+VERBAL,"Complete la oración: «Aunque estudió mucho, no aprobó el examen; ____, no se rindió».",sin embargo,por lo tanto,además,porque,A
+VERBAL,Complete la oración: «La biblioteca estaba tan ____ que se podía escuchar el vuelo de una mosca».,concurrida,silenciosa,iluminada,antigua,B
+VERBAL,Complete la oración: «La vegetación amazónica es exuberante ____ las abundantes lluvias».,a pesar de,en lugar de,gracias a,sin,C
+VERBAL,"Lea: «El reciclaje reduce la cantidad de residuos que llegan a los vertederos y ahorra materias primas. Además, disminuye el consumo de energía en la fabricación de nuevos productos». ¿Cuál es la idea principal?",El reciclaje es demasiado costoso para las industrias.,Los vertederos son la mejor solución para la basura.,La energía se produce a partir de materias primas recicladas.,El reciclaje beneficia al ambiente al reducir residuos y consumo de recursos.,D
+VERBAL,"Lea: «Marta llegó a la reunión empapada y con el paraguas roto. Afuera, el viento sacudía los árboles». Se puede inferir que:",había una tormenta con lluvia y viento,la reunión fue cancelada,hacía mucho calor ese día,Marta olvidó su paraguas en casa,A
+VERBAL,"Lea: «Los cóndores anidan en riscos de gran altura y generalmente ponen un solo huevo cada dos años. Por ello su población se recupera con lentitud». Según el texto, la población del cóndor se recupera lentamente porque:",anida en lugares muy bajos,pone pocos huevos y con poca frecuencia,se alimenta de pocas presas,vive en zonas sin riscos,B
+VERBAL,Elimine la oración que NO se relaciona con el tema. (1) El café ecuatoriano se cultiva en varias provincias. (2) Las plantaciones requieren sombra y clima templado. (3) La luna llena ocurre cada veintinueve días aproximadamente. (4) La cosecha se realiza cuando el fruto está rojo.,Oración 1,Oración 2,Oración 3,Oración 4,C
+VERBAL,Elimine la oración que NO se relaciona con el tema. (1) El delfín es un mamífero marino. (2) Respira aire mediante pulmones. (3) Los Andes tienen picos cubiertos de nieve. (4) Se comunica mediante sonidos.,Oración 1,Oración 2,Oración 3,Oración 4,C
+VERBAL,Analogía: PÁJARO : NIDO :: ABEJA : ?,miel,flor,zumbido,colmena,D
+VERBAL,Analogía: TERMÓMETRO : TEMPERATURA :: BALANZA : ?,altura,tiempo,distancia,peso,D
+VERBAL,Sinónimo de ESCASO:,insuficiente,abundante,enorme,costoso,A
+VERBAL,Antónimo de AUDAZ:,valiente,temeroso,intrépido,osado,B
+VERBAL,Sinónimo de MITIGAR:,agravar,ignorar,aliviar,aumentar,C
+VERBAL,Complete la oración: «El científico presentó pruebas ____ que respaldaban su hipótesis».,frágiles,ambiguas,dudosas,contundentes,D
+VERBAL,"Complete la oración: «Si no hubieras corrido, ____ el tren».",habrías perdido,perdieras,perderás,pierdes,A
+VERBAL,"Lea: «Tras años de sequía, los agricultores miraban con ZOZOBRA el cielo despejado». En el contexto, ZOZOBRA significa:",alegría,angustia,indiferencia,admiración,B
+VERBAL,Elimine la oración que NO se relaciona con el tema. (1) La fotosíntesis permite a las plantas producir su alimento. (2) La final del campeonato se jugó el domingo. (3) Ocurre principalmente en las hojas. (4) Requiere luz solar.,Oración 1,Oración 2,Oración 3,Oración 4,B
+LENGUA,¿Cuál de las siguientes palabras está escrita correctamente?,exepción,excepsión,excepción,ecepción,C
+LENGUA,¿Cuál de las siguientes palabras es aguda y lleva tilde?,árbol,médico,caminar,canción,D
+LENGUA,¿Cuál de las siguientes palabras es esdrújula?,teléfono,cárcel,canción,lápiz,A
+LENGUA,¿En qué oración se usa correctamente la tilde diacrítica?,Tú casa es grande.,Tú eres mi mejor amigo.,Dame él libro.,Yo se que vendrás.,B
+LENGUA,¿Cuál de las siguientes palabras contiene un hiato?,ciudad,cuento,poeta,peine,C
+LENGUA,¿Cuál de las siguientes palabras contiene un diptongo?,leer,poeta,país,baile,D
+LENGUA,¿En qué oración el uso de mayúsculas es correcto?,Quito es la capital de Ecuador.,Mi cumpleaños es en Marzo.,Viajaremos el Lunes a Cuenca.,La doctora Pérez Trabaja aquí.,A
+LENGUA,¿Cuál de las siguientes oraciones está bien puntuada?,"Pedro ven, acá.","Pedro, ven acá.","Pedro, ven, acá.","Pedro ven acá,",B
+LENGUA,Complete con la forma correcta: «¿____ no viniste a clases?»,Porque,Porqué,Por qué,Por que,C
+LENGUA,Complete con la forma correcta: «No quiero té ____ café».,si no,sinó,cino,sino,D
+LENGUA,"En la oración «Rápidamente salió de casa», la palabra «rápidamente» es un:",adverbio,adjetivo,sustantivo,verbo,A
+LENGUA,"En la oración «Los estudiantes del colegio ganaron el concurso», el sujeto es:",del colegio,Los estudiantes del colegio,el concurso,ganaron el concurso,B
+LENGUA,La forma verbal «habíamos terminado» corresponde al:,pretérito perfecto compuesto del indicativo,pretérito imperfecto del indicativo,pretérito pluscuamperfecto del indicativo,futuro perfecto del indicativo,C
+LENGUA,"En la oración «Ojalá llueva mañana», el verbo está en modo:",indicativo,imperativo,infinitivo,subjuntivo,D
+LENGUA,¿Cuál de las siguientes oraciones presenta concordancia correcta?,Los problemas fueron resueltos.,Los problemas fue resuelto.,Los problema fueron resueltos.,Los problemas fueron resuelto.,A
+LENGUA,"Según la actitud del hablante, la oración «¡Qué hermoso paisaje!» es:",interrogativa,exclamativa,desiderativa,dubitativa,B
+LENGUA,"La oración «Llegué temprano, pero no te encontré» es una oración compuesta:",coordinada copulativa,coordinada disyuntiva,coordinada adversativa,subordinada causal,C
+LENGUA,"En la oración «Ana regaló flores a su madre», el complemento indirecto es:",flores,Ana,regaló,a su madre,D
+LENGUA,¿Cuál de las siguientes palabras es una preposición?,desde,pero,también,aunque,A
+LENGUA,La oración «La casa fue construida por obreros» está en voz:,activa,pasiva,impersonal,reflexiva,B
+LENGUA,Un artículo de opinión que defiende una postura con razones y argumentos es un texto:,narrativo,descriptivo,argumentativo,instructivo,C
+LENGUA,Una receta de cocina es un texto:,narrativo,argumentativo,lírico,instructivo,D
+LENGUA,Las preguntas básicas que responde el primer párrafo (lead) de una noticia son:,"qué, quién, cuándo, dónde, cómo y por qué","cuánto, para quién, con qué y hasta cuándo","quién, cuánto cuesta, cuál y de qué color","cómo se siente, qué opina y a quién le gusta",A
+LENGUA,«Tus ojos son dos luceros» es un ejemplo de:,símil,metáfora,hipérbole,personificación,B
+LENGUA,«Eres rápido como el viento» es un ejemplo de:,metáfora,ironía,símil,aliteración,C
+LENGUA,«Te lo he dicho mil veces» contiene una:,onomatopeya,anáfora,antítesis,hipérbole,D
+LENGUA,«El viento susurraba secretos a los árboles» contiene una:,personificación,hipérbole,antítesis,onomatopeya,A
+LENGUA,«Odio y amo a la vez» contiene una:,hipérbole,antítesis,anáfora,epíteto,B
+LENGUA,¿Cuál de las siguientes palabras es una onomatopeya?,reloj,sonido,tictac,campana,C
+LENGUA,¿Cuál de las siguientes obras pertenece al género narrativo?,un soneto,una comedia,una oda,un cuento,D
+LENGUA,"En un texto teatral, las indicaciones del autor sobre gestos, movimientos y escenografía se llaman:",acotaciones,estrofas,versos,narrador,A
+LENGUA,Un soneto está formado por:,doce versos,catorce versos,dieciséis versos,diez versos,B
+LENGUA,«Cien años de soledad» es una novela del escritor colombiano:,Mario Vargas Llosa,Julio Cortázar,Gabriel García Márquez,Pablo Neruda,C
+LENGUA,"La novela «Huasipungo», que denuncia la explotación del indígena, fue escrita por el ecuatoriano:",Juan Montalvo,Jorge Carrera Andrade,Juan León Mera,Jorge Icaza,D
+LENGUA,La novela «Cumandá» es obra del escritor ecuatoriano:,Juan León Mera,Jorge Icaza,Juan Montalvo,Eugenio Espejo,A
+LENGUA,«La victoria de Junín: Canto a Bolívar» es una obra del poeta guayaquileño:,Juan León Mera,José Joaquín de Olmedo,Juan Montalvo,Jorge Carrera Andrade,B
+LENGUA,«Capítulos que se le olvidaron a Cervantes» es una obra del ensayista ambateño:,Juan León Mera,Jorge Icaza,Juan Montalvo,José Joaquín de Olmedo,C
+LENGUA,¿Cuál de los siguientes escritores integró el Grupo de Guayaquil?,Jorge Icaza,Juan Montalvo,Juan León Mera,Joaquín Gallegos Lara,D
+LENGUA,«Veinte poemas de amor y una canción desesperada» es una obra del poeta chileno:,Pablo Neruda,Octavio Paz,César Vallejo,Rubén Darío,A
+LENGUA,La primera escritora latinoamericana en recibir el Premio Nobel de Literatura (1945) fue:,Isabel Allende,Gabriela Mistral,Alfonsina Storni,Sor Juana Inés de la Cruz,B

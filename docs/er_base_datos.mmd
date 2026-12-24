@@ -1,0 +1,127 @@
+erDiagram
+    registro_nacional ||--o| cuenta : "usuario = identificacion"
+    registro_nacional ||--o{ inscripcion : "se inscribe"
+    registro_nacional ||--o{ intento_examen : "rinde"
+    registro_nacional ||--o{ resultado_final : "obtiene"
+    registro_nacional ||--o| perfil_aspirante : "corrige datos"
+    registro_nacional ||--o{ reporte_dato : "avisa error"
+    registro_nacional ||--o{ nota_examen : "tiene nota"
+    perfil_aspirante ||--o{ perfil_cambio : "se audita"
+    proceso ||--o{ nota_examen : registra
+    proceso ||--o{ inscripcion : tiene
+    proceso ||--o{ intento_examen : tiene
+    proceso ||--|| config_puntaje : configura
+    proceso ||--o{ config_puntos : configura
+    proceso ||--o{ resultado_final : publica
+    intento_examen ||--|{ intento_pregunta : contiene
+    pregunta ||--o{ intento_pregunta : "se asigna en"
+    registro_nacional {
+        varchar identificacion PK
+        varchar tipo "CEDULA|PASAPORTE"
+        varchar nombres
+        varchar apellidos
+        date fecha_nacimiento
+        varchar pais
+        varchar nacionalidad
+        numeric nota_grado "0-10"
+        smallint banderas_11 "11 columnas 0/1"
+    }
+    cuenta {
+        varchar usuario PK
+        varchar rol
+        varchar hash_contrasena "PBKDF2"
+        smallint debe_cambiar
+    }
+    proceso {
+        varchar codigo PK
+        date inscripcion_inicio
+        date inscripcion_fin
+        date evaluacion_inicio
+        date evaluacion_fin
+        smallint resultados_publicados
+        smallint habilitado "0/1"
+        smallint simulador_activo "0/1"
+    }
+    inscripcion {
+        int id PK
+        varchar identificacion FK
+        varchar proceso FK
+        varchar facultad
+        varchar carrera
+        varchar sede
+    }
+    pregunta {
+        int id PK
+        varchar materia
+        varchar enunciado
+        varchar opcion_a_d "4 columnas"
+        smallint correcta "0-3"
+    }
+    intento_examen {
+        int id PK
+        varchar identificacion FK
+        varchar proceso FK
+        varchar estado "EN_CURSO|RENDIDO"
+        numeric nota "sobre 1000"
+    }
+    intento_pregunta {
+        int id PK
+        int intento_id FK
+        int pregunta_id FK
+        smallint orden
+        varchar orden_opciones
+        smallint respuesta
+    }
+    config_puntaje {
+        varchar proceso PK
+        numeric peso_examen
+        numeric peso_grado
+        numeric tope_vulnerabilidad
+    }
+    config_puntos {
+        varchar proceso PK
+        varchar condicion PK
+        numeric puntos
+    }
+    config_auditoria {
+        int id PK
+        varchar usuario
+        varchar campo
+        varchar anterior
+        varchar nuevo
+    }
+    resultado_final {
+        varchar identificacion PK
+        varchar proceso PK
+        numeric nota_examen
+        numeric nota_grado
+        numeric puntos_accion_afirmativa
+        numeric nota_final
+    }
+    nota_examen {
+        varchar identificacion PK
+        varchar proceso PK
+        numeric nota "0-1000"
+        varchar origen "IMPORTACION|SIMULADOR"
+    }
+    perfil_aspirante {
+        varchar identificacion PK
+        varchar nombres
+        varchar apellidos
+        varchar correo
+        varchar telefono
+    }
+    perfil_cambio {
+        int id PK
+        varchar identificacion FK
+        varchar campo
+        varchar anterior
+        varchar nuevo
+    }
+    reporte_dato {
+        int id PK
+        varchar identificacion FK
+        varchar campo
+        varchar detalle
+        smallint atendido
+    }
